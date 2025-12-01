@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rally your crew, track weather, and hit the next beach cleanup with our dope map app!">
+    <meta name="theme-color" content="#00A8CC">
+    <title>ShoreSquad - Beach Cleanup Community</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <h1>🏄 ShoreSquad</h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#map" class="nav-link">Find Cleanups</a></li>
+                    <li><a href="#weather" class="nav-link">Weather</a></li>
+                    <li><a href="#crew" class="nav-link">My Crew</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Rally Your Crew 🌊</h2>
+            <p>Track weather, plan cleanups, and make ocean conservation social and fun.</p>
+            <button class="cta-button" id="getStartedBtn">Get Started</button>
+        </div>
+    </section>
+
+    <!-- Main Content Area -->
+    <main class="container">
+        <!-- Map Section -->
+        <section class="section map-section" id="map">
+            <h2>Find Beach Cleanups Near You</h2>
+            <div class="map-placeholder" id="mapContainer">
+                <p>Interactive map loading...</p>
+            </div>
+            <div class="cleanup-list">
+                <h3>Upcoming Cleanups</h3>
+                <ul id="cleanupsList" class="cleanup-items">
+                    <li class="cleanup-item">
+                        <strong>Sunset Beach</strong> - Tomorrow, 9:00 AM
+                        <span class="participants">5 crew members</span>
+                    </li>
+                    <li class="cleanup-item">
+                        <strong>Coral Cove</strong> - Saturday, 10:00 AM
+                        <span class="participants">3 crew members</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Weather Section -->
+        <section class="section weather-section" id="weather">
+            <h2>Real-Time Weather</h2>
+            <div class="weather-grid" id="weatherContainer">
+                <div class="weather-card">
+                    <h3>Current Conditions</h3>
+                    <p id="weatherData">Fetching weather data...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Crew Section -->
+        <section class="section crew-section" id="crew">
+            <h2>Your Crew</h2>
+            <div class="crew-members" id="crewContainer">
+                <div class="crew-card">
+                    <h3>Create Your Profile</h3>
+                    <form id="crewForm" class="crew-form">
+                        <input type="text" id="crewName" placeholder="Your name" required>
+                        <input type="email" id="crewEmail" placeholder="Your email" required>
+                        <textarea id="crewBio" placeholder="Tell us about your eco-passion!" rows="3"></textarea>
+                        <button type="submit" class="submit-btn">Join ShoreSquad</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 ShoreSquad - Making beaches cleaner, one crew at a time. 🌍</p>
+        <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="#privacy">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
